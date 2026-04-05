@@ -1,0 +1,21 @@
+[
+  {
+    "id": 1,
+    "vendor_name": "Cisco Systems",
+    "contact_name": "John Smith",
+    "contact_email": "john@cisco.com",
+    "contact_phone": "+1-555-0100",
+    "work_order": "WO-TX-2025-001",
+    "site_name": "Addison-TX-Edge-01",
+    "work_type": "Rack & Stack",
+    "start_date": "2026-04-05",
+    "end_date": "2026-04-05",
+    "engineer": "Mohammad Sameeruddin",
+    "status": "Scheduled",
+    "quality_score": 0,
+    "quality_accepted": false,
+    "created_date": "2026-04-05 15:28",
+    "last_updated": "2026-04-05 15:28",
+    "notes": ""
+  }
+]
